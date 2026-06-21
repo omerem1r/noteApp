@@ -88,6 +88,12 @@ npm install
 
 4. Gerekli ortam değişkenlerini (.env) tanımlayınız.
 
+Bu proje taslak olarak geliştirilmiştir ve mimarisi Gemini API entegrasyonu üzerine kurgulanmıştır. Uygulamanın tam kapasite çalışabilmesi için ana dizinde gizli bir `.env` dosyası oluşturulmalı ve içerisine aşağıdaki gibi bir Gemini API anahtarı tanımlanmalıdır:
+
+```env
+GEMINI_API_KEY=kendi_api_anahtarinizi_buraya_yaziniz
+```
+
 5. Uygulamayı çalıştırınız.
 
 ```bash
@@ -107,6 +113,12 @@ npm run dev
    * İçeriği kısaltınız,
    * Metni farklı üsluplarda yeniden oluşturunuz.
 5. Düzenlenen notları kullanmaya devam ediniz.
+
+---
+
+# Ekran Görüntüleri
+
+https://i.postimg.cc/ZRTNYf16/note-App.png
 
 ---
 
